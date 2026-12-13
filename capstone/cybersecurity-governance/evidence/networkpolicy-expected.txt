@@ -1,0 +1,8 @@
+Test 1: Unauthorized pod in default namespace
+Expected: Connection to database port 5432 blocked
+
+Test 2: Unauthorized pod in another namespace
+Expected: Connection to database port 5432 blocked
+
+Positive control: Authorized web pod
+Expected: Database connection succeeds

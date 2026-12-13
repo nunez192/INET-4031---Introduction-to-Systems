@@ -1,0 +1,17 @@
+NetworkPolicy: db-clients
+
+Configuration verification: Pass
+Database port: 5432/TCP
+Allowed sources: app=web and app=db-exporter
+
+Test 1: Unauthorized pod in default namespace
+Result: Not verified
+
+Test 2: Unauthorized pod in another namespace
+Result: Not verified
+
+Reason: Database pod is not ready and the
+database service has no available endpoints.
+
+Next action: Restore database availability
+and repeat connectivity tests.

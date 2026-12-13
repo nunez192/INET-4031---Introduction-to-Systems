@@ -5,5 +5,12 @@ CG-03,Secret detection in Git history,Gitleaks,Fail,evidence/gitleaks-report.jso
 CG-04,Infrastructure configuration scanning,Checkov,Fail,evidence/checkov-initial.txt,24 checks failed
 CG-05,Database container security context,kube-score,Fail,evidence/kube-score-initial.txt,Database manifest lacks a security context
 CG-06,Database resource requests and limits,kube-score,Fail,evidence/kube-score-initial.txt,Database manifest lacks CPU and memory requests and limits
-CG-07,Database network isolation,kube-score,Needs Review,evidence/kube-score-initial.txt,Static scan found no matching NetworkPolicy; live cluster has db-clients policy
-CG-08,Application secrets managed in Kubernetes,kubectl,Needs Review,evidence/environment-checkpoint.txt,Web deployment references app-secrets; verify effective secret usage
+CG-07,Database network isolation,kube-score,Fail,evidence/kube-score-initial.txt,Static scan found no matching NetworkPolicy; live cluster has db-clients policy
+CG-08,Application secrets managed in Kubernetes,kubectl,Fail,evidence/environment-checkpoint.txt,Web deployment references app-secrets; verify effective secret usage
+CG-09,Enforce non-root execution,kubectl,Fail,evidence/web-deployment.txt,Container overrides non-root enforcement
+CG-10,Prevent privilege escalation,kubectl,Pass,evidence/web-deployment.txt,Privilege escalation disabled
+CG-11,Drop Linux capabilities,kubectl,Pass,evidence/web-deployment.txt,All capabilities dropped
+CG-12,CPU and memory limits,kubectl,Pass,evidence/web-deployment.txt,CPU 500m and memory 256Mi
+CG-13,Disable privileged containers,kubectl,Pass,evidence/web-deployment.txt,Privileged mode disabled
+CG-14,Read-only root filesystem,kubectl,Fail,evidence/web-deployment.txt,Root filesystem is writable
+CG-15,CPU and memory requests,kubectl,Pass,evidence/web-deployment.txt,CPU 50m and memory 64Mi

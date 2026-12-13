@@ -1,0 +1,9 @@
+Thu Dec 10 12:23:41 AM UTC 2026
+environment: exit code 0
+pods: exit code 0
+networkpolicy: exit code 0
+trivy: exit code 1
+gitleaks: exit code 1
+checkov: exit code 1
+kube-score exit code: 1
+Runtime: 25 seconds

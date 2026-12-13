@@ -60,3 +60,30 @@ configuration warnings. RBAC and NetworkPolicy tests are planned for Week 12.
 - Author: Shanna
 - Tester: Shanna
 - Final verification: Pending
+
+## Final Capstone Verification
+
+| Test | Expected | Actual | Status |
+|---|---|---|---|
+| Vulnerability remediation | Reduce HIGH findings | 48 to 47 | Pass |
+| Critical vulnerabilities | Zero | Zero | Pass |
+| RBAC verification | 8 matching results | 8 matched | Pass |
+| Control matrix | At least 15 controls | 15 documented | Pass |
+| Risk register | At least 8 risks | 8 documented | Pass |
+| Evidence runtime | Under 300 seconds | 25 seconds | Pass |
+| Security policies | 3 policies | 3 created | Pass |
+| Gitleaks | No unresolved findings | 1 potential secret | Fail |
+| Database readiness | Ready | Not ready | Fail |
+| NetworkPolicy connectivity | Unauthorized traffic blocked | Not verified | Pending |
+| Clean VM rebuild | Successful rebuild | Not verified | Pending |
+
+## Final Assessment
+
+Security remediation and RBAC verification were successful.
+The evidence collection script completed within the time limit.
+
+Database recovery, secrets investigation, network connectivity
+testing, and clean VM rebuilding remain outstanding.
+
+Author: Shanna Nunez
+Tester: Shanna Nunez

@@ -1,0 +1,18 @@
+RBAC Verification
+Thu Dec 10 12:11:48 AM UTC 2026
+system:serviceaccount:default:default | get secrets
+Expected: no | Actual: no
+system:serviceaccount:default:default | list pods
+Expected: no | Actual: no
+system:serviceaccount:default:default | delete pods
+Expected: no | Actual: no
+system:serviceaccount:default:default | create deployments
+Expected: no | Actual: no
+system:serviceaccount:monitoring:prometheus-server | get secrets
+Expected: no | Actual: no
+system:serviceaccount:monitoring:prometheus-server | list pods
+Expected: yes | Actual: yes
+system:serviceaccount:monitoring:prometheus-server | delete pods
+Expected: no | Actual: no
+system:serviceaccount:monitoring:prometheus-server | create deployments
+Expected: no | Actual: no
